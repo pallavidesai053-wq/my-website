@@ -1,0 +1,253 @@
+/* Home Page Background */
+.home-body {
+    background: linear-gradient(135deg, #e9f1ff, #ffffff);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Center Container */
+.home-container {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Title */
+.title {
+    font-size: 36px;
+    color: #0056d6;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* Profile Section Layout */
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Profile Picture - FIXED & IMPROVED */
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #007bff;
+    padding: 3px;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0, 123, 255, 0.5);
+    animation: fadeIn 1.2s ease;
+}
+
+/* Info Card */
+.info-card {
+    width: 90%;
+    max-width: 600px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    animation: slideUp 1.2s ease;
+}
+.info-card h2 {
+    font-size: 26px;
+    color: #0056d6;
+    margin-bottom: 20px;
+}
+.info-card p {
+    font-size: 16px;
+    color: #444;
+    margin: 8px 0;
+}
+
+/* View Resume Button */
+.view-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    border-radius: 8px;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+.view-btn:hover {
+    background: #0056b3;
+}
+
+/* Center Button */
+.btn-center {
+    text-align: center;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .info-card {
+        width: 95%;
+    }
+}
+.resume-page {
+    background: #eef3ff;
+    font-family: 'Poppins', sans-serif;
+    padding: 10px; /* Adjusted padding */
+    margin: 0;
+}
+
+/* Resume Wrapper */
+.resume-wrapper {
+    width: 100%;
+    max-width: 900px; /* Ensure content does not overflow */
+    margin: 0 auto;
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Header */
+.resume-header {
+    text-align: center;
+    margin-bottom: 20px; /* Reduced margin */
+}
+.resume-header h1 {
+    color: #000000;
+    font-size: 34px;
+    font-weight: 600;
+}
+.header-info {
+    font-size: 15px;
+    color: #444;
+}
+
+/* Layout: Two Column */
+.resume-container {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; /* Allow content to wrap on smaller screens */
+}
+.container p {
+	line height: 1.2;
+}
+.left-column, .right-column {
+    width: 48%; /* Adjust width to fit content side-by-side */
+}
+
+/* Sections */
+.section {
+    margin-bottom: 15px; /* Reduced margin */
+    padding: 15px;
+    background: #f8faff;
+    border-left: 4px solid #007bff;
+    border-radius: 10px;
+}
+
+.section h2 {
+    margin-top: 0;
+    color: #007bff;
+    font-size: 20px;
+}
+
+.edu-box h3 {
+    margin-bottom: 5px;
+    color: #444;
+}
+
+/* ----- FIXED PROJECT CONTAINER SPACING & LAYOUT ----- */
+
+.project-box {
+    background: #e8f0ff;
+    padding: 12px 15px;         /* Reduced padding */
+    border-radius: 10px;
+    margin-bottom: 10px;        /* Less space between project boxes */
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Project Title */
+.project-box h3 {
+    margin: 0 0 4px 0;          /* Reduced gap under title */
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Project Description */
+.project-box p {
+    margin: 0 0 6px 0;          /* Less spacing between paragraphs */
+    color: #555;
+    font-size: 14px;
+    line-height: 1.4;           /* More compact readable line spacing */
+}
+
+/* PROJECT SECTION BOX (Whole Section Container) */
+.section.projects-section {
+    padding: 12px 15px;         /* Reduced inner space */
+    margin-bottom: 12px;        /* Reduced section spacing */
+    background: #f8faff;
+    border-left: 4px solid #007bff;
+    border-radius: 10px;
+}
+
+/* Reduce spacing in project section header */
+.section.projects-section h2 {
+    margin-bottom: 8px;         /* Tight spacing under “Projects” title */
+}
+
+
+/* Skills List */
+.skills-list {
+    list-style: none;
+    padding-left: 0;
+}
+.skills-list li {
+    background: #e8f0ff;
+    margin: 6px 0;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+/* Buttons */
+.buttons {
+    text-align: center;
+    margin-top: 20px; /* Reduced top margin */
+}
+.btn {
+    background: #007bff;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 20px;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #0056b3;
+}
+
+/* PDF print formatting */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #resumeContent, #resumeContent * {
+        visibility: visible;
+    }
+    #resumeContent {
+        margin: 0;
+        width: 100%;
+        box-shadow: none;
+    }
+}
+
